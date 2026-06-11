@@ -1,0 +1,120 @@
+<div class="recycle-app">
+  <nav class="navbar">
+    <div class="logo">
+      <span class="folha">🌱</span> ReCycle
+    </div>
+    <div class="nav-links">
+      <a (click)="irParaTela('home')">Início</a>
+      <a href="#sobre">Como Funciona</a>
+      <a href="#mapa">Mapa de Coleta</a>
+      <a href="#faq">Dúvidas</a>
+      <button class="btn-login" (click)="irParaTela('login')">Entrar</button>
+    </div>
+  </nav>
+
+  <div *ngIf="telaAtual === 'home'">
+    <header class="hero">
+      <h1>Conectando quem recicla com quem transforma</h1>
+      <p>O ReCycle é a ponte inteligente entre cidadãos conscientes e empresas de coleta seletiva. Mude o mundo a partir do seu descarte.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary" (click)="irParaTela('cadastro')">Quero Reciclar</button>
+        <button class="btn-secondary" (click)="irParaTela('cadastro')">Sou uma Empresa</button>
+      </div>
+    </header>
+
+    <section id="sobre" class="section sobre">
+      <h2>Como funciona a nossa ideia de negócio?</h2>
+      <div class="cards-container">
+        <div class="card">
+          <div class="icon">👤</div>
+          <h3>Para Recicladores</h3>
+          <p>Pessoas normais que desejam descartar seus resíduos corretamente. Você separa o lixo, abre o app, encontra o ponto ou solicita uma coleta e ajuda o meio ambiente.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🏢</div>
+          <h3>Para Coletores</h3>
+          <p>Empresas e cooperativas de reciclagem homologadas. Recebem alertas de materiais disponíveis na região, traçam rotas eficientes e otimizam seus processos de captação.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapa" class="section mapa-section">
+      <h2>Pontos de Coleta Próximos</h2>
+      <p>Utilizamos a API do Google Maps para encontrar o destino ideal para o seu material.</p>
+      
+      <div class="mapa-container">
+        <div class="google-map-mock">
+          <div class="map-pin pin1">📍</div>
+          <div class="map-pin pin2">📍</div>
+          <div class="info-window">Sua Localização</div>
+        </div>
+        
+        <div class="map-sidebar">
+          <h3>Locais Encontrados</h3>
+          <div class="ponto-item" *ngFor="let ponto of pontosColeta">
+            <h4>{{ ponto.nome }}</h4>
+            <p><strong>Endereço:</strong> {{ ponto.endereco }}</p>
+            <span class="tag-distancia">⏱️ {{ ponto.distancia }} de você</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+      <h2>Dúvidas Frequentes</h2>
+      <div class="faq-container">
+        <div class="faq-item" *ngFor="let faq of faqs; let i = index" (click)="toggleFaq(i)">
+          <div class="faq-pergunta">
+            <h3>{{ faq.pergunta }}</h3>
+            <span>{{ faq.aberta ? '▲' : '▼' }}</span>
+          </div>
+          <div class="faq-resposta" *ngIf="faq.aberta">
+            <p>{{ faq.resposta }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div *ngIf="telaAtual === 'login' || telaAtual === 'cadastro'" class="auth-container">
+    <div class="auth-card">
+      <button class="btn-voltar" (click)="irParaTela('home')">← Voltar para o Site</button>
+      
+      <h2 *ngIf="telaAtual === 'login'">Entrar no ReCycle</h2>
+      <h2 *ngIf="telaAtual === 'cadastro'">Criar Nova Conta</h2>
+      
+      <form (submit)="fazerLogin()">
+        <div class="form-group" *ngIf="telaAtual === 'cadastro'">
+          <label>Selecione seu perfil:</label>
+          <select [(ngModel)]="usuario.tipo" name="tipo">
+            <option value="reciclador">Reciclador (Pessoa Física)</option>
+            <option value="coletor">Coletor (Empresa/Cooperativa)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>E-mail:</label>
+          <input type="email" [(ngModel)]="usuario.email" name="email" placeholder="exemplo@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Senha:</label>
+          <input type="password" [(ngModel)]="usuario.senha" name="senha" placeholder="Digite sua senha" required>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          {{ telaAtual === 'login' ? 'Acessar Sistema' : 'Finalizar Cadastro' }}
+        </button>
+      </form>
+
+      <p class="auth-toggle">
+        <span *ngIf="telaAtual === 'login'">Não tem conta? <a (click)="irParaTela('cadastro')">Cadastre-se</a></span>
+        <span *ngIf="telaAtual === 'cadastro'">Já possui conta? <a (click)="irParaTela('login')">Faça Login</a></span>
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 ReCycle Project - Consciência Verde e Sustentabilidade.</p>
+  </footer>
+</div>
