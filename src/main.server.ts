@@ -4,4 +4,4 @@ import { config } from './app/app.config.server';
 import { BootstrapContext } from '@angular/platform-browser';
 
 export default (context: BootstrapContext) =>
-  bootstrapApplication(AppComponent, config, context);
+  bootstrapApplication(AppComponent, config, context);''
