@@ -1,0 +1,14 @@
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\bin\Debug\net10.0\ReCycleSite.exe
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\bin\Debug\net10.0\ReCycleSite.deps.json
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\bin\Debug\net10.0\ReCycleSite.runtimeconfig.json
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\bin\Debug\net10.0\ReCycleSite.dll
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\bin\Debug\net10.0\ReCycleSite.pdb
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.AssemblyInfoInputs.cache
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.AssemblyInfo.cs
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.dll
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\refint\ReCycleSite.dll
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.pdb
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ReCycleSite.genruntimeconfig.cache
+C:\Users\Pichau\OneDrive\Documentos\ReCycleSite\obj\Debug\net10.0\ref\ReCycleSite.dll

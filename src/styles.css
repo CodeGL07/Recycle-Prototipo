@@ -1,0 +1,21 @@
+:root {
+  --bg-verde: #a2dbb6; 
+  --verde-escuro: #2b7042;
+  --verde-botao: #5cb85c;
+  --card-bg: #f7f1f1;
+  --text-color: #333333;
+  --input-bg: #9cdcb4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  color: var(--text-color);
+  background-color: hwb(120 95% 5%);
+  line-height: 1.6;
+}

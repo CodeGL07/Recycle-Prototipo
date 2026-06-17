@@ -1,0 +1,44 @@
+<header style="background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; padding: 15px 20px;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+    <a href="#" style="font-size: 28px; font-weight: bold; color: var(--verde-escuro); border: 2px solid var(--verde-escuro); padding: 2px 15px; border-radius: 8px; text-decoration: none;">ReCycle</a>
+    <nav>
+      <ul style="display: flex; list-style: none; gap: 20px; font-weight: 600;">
+        <li><a href="#projeto" style="text-decoration: none; color: var(--text-color);">O Projeto</a></li>
+        <li><a href="#interfaces" style="text-decoration: none; color: var(--text-color);">Aplicativo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section style="background: linear-gradient(135deg, #e8f5e9 0%, var(--bg-verde) 100%); padding: 80px 20px; text-align: center;">
+  <div style="max-width: 800px; margin: 0 auto;">
+    <h1 style="font-size: 42px; color: var(--verde-escuro); margin-bottom: 20px;">Descarte com Consciência, Colete com Eficiência</h1>
+    <p style="font-size: 18px; margin-bottom: 30px; color: #444;">A ponte inteligente conectando moradores a coletores autônomos de forma inteligente.</p>
+    <a href="#interfaces" style="background-color: var(--verde-escuro); color: white; padding: 12px 30px; border-radius: 25px; font-weight: bold; text-decoration: none; display: inline-block;">Testar Protótipo Dinâmico</a>
+  </div>
+</section>
+
+<section id="projeto" style="padding: 70px 20px; max-width: 1200px; margin: 0 auto;">
+  <h2 style="text-align: center; color: var(--verde-escuro); font-size: 32px; margin-bottom: 40px;">O Objetivo do ReCycle</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+    <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid var(--bg-verde);">
+      <h3 style="color: var(--verde-escuro); margin-bottom: 15px;">Apoio aos Coletores Autônomos</h3>
+      <p>Nosso foco é dar visibilidade a coletores independentes, facilitando que encontrem novos pontos de coleta residencial de forma direta.</p>
+    </div>
+    <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid var(--bg-verde);">
+      <h3 style="color: var(--verde-escuro); margin-bottom: 15px;">Aviso Rápido</h3>
+      <p>Permite que residências e comércios avisem em tempo real quando possuem materiais recicláveis prontos para recolhimento.</p>
+    </div>
+  </div>
+</section>
+
+<section id="interfaces" style="background-color: #eef7f1; padding: 70px 20px; text-align: center;">
+  <h2 style="color: var(--verde-escuro); font-size: 32px; margin-bottom: 10px;">Visualização das Interfaces</h2>
+  <p style="color: #666; margin-bottom: 40px;">Clique nos botões internos do telemóvel ou no painel para testar.</p>
+  
+  <app-recycle></app-recycle>
+</section>
+
+<footer style="background-color: var(--verde-escuro); color: white; text-align: center; padding: 30px 20px;">
+  <p>&copy; 2026 ReCycle - Unindo forças por cidades mais sustentáveis.</p>
+</footer>
